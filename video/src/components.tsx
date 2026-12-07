@@ -128,7 +128,7 @@ export const Pointer: React.FC<{ x: number; y: number; pressed?: boolean }> = ({
   </svg>
 );
 
-/** Small cursor-arrow glyph used for Glidepad Host's menu bar icon. */
+/** Small cursor-arrow glyph used for GlideTouch Host's menu bar icon. */
 export const MenuBarGlyph: React.FC<{ color?: string }> = ({ color = "#1d1d1f" }) => (
   <svg width={18} height={24} viewBox="0 0 17 24">
     <path d="M1 1 L1 19 L5.5 14.8 L8.6 22 L11.6 20.7 L8.6 13.7 L14.6 13.7 Z" fill={color} />
@@ -143,7 +143,7 @@ export const MacScreen: React.FC<{
   height: number;
   left: number;
   top: number;
-  showIcon?: number; // 0..1 pop-in of the Glidepad Host menu bar icon
+  showIcon?: number; // 0..1 pop-in of the GlideTouch Host menu bar icon
   iconActive?: boolean;
   children?: React.ReactNode;
 }> = ({ width, height, left, top, showIcon = 1, iconActive, children }) => (
@@ -205,10 +205,10 @@ export const MacScreen: React.FC<{
   </div>
 );
 
-/** x of the Glidepad Host icon's centre, measured from the screen's inner left edge. */
+/** x of the GlideTouch Host icon's centre, measured from the screen's inner left edge. */
 export const menuIconX = (screenWidth: number) => screenWidth - 193;
 
-/** The Glidepad Host menu, styled after the real MenuView. */
+/** The GlideTouch Host menu, styled after the real MenuView. */
 export const HostMenu: React.FC<{
   screenWidth: number;
   open: number; // 0..1
@@ -234,7 +234,7 @@ export const HostMenu: React.FC<{
     }}
   >
     <div>
-      <div style={{ fontWeight: 700, fontSize: 18 }}>Glidepad Host</div>
+      <div style={{ fontWeight: 700, fontSize: 18 }}>GlideTouch Host</div>
       <div style={{ color: colors.muted, fontSize: 15, marginTop: 2 }}>{status}</div>
     </div>
     <div style={{ height: 1, background: "rgba(0,0,0,0.1)" }} />

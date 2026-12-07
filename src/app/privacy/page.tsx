@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Glidepad and Glidepad Host handle your data: nothing is collected.",
+  description: "How GlideTouch and GlideTouch Host handle your data: nothing is collected.",
 };
 
 export default function PrivacyPage() {
@@ -13,7 +13,7 @@ export default function PrivacyPage() {
       <p className="mt-2 text-sm">Last updated: {site.privacyUpdated}</p>
 
       <p className="mt-8">
-        This policy covers <strong>Glidepad</strong> for iPhone and iPad and <strong>Glidepad Host</strong> for Mac
+        This policy covers <strong>GlideTouch</strong> for iPhone and iPad and <strong>GlideTouch Host</strong> for Mac
         (together, &ldquo;the apps&rdquo;), provided by {site.developer} (&ldquo;we&rdquo;). The short version:{" "}
         <strong>we don&apos;t collect any of your data.</strong> The apps talk only to each other, on your own local
         network.
@@ -29,12 +29,12 @@ export default function PrivacyPage() {
       <p>To work, the apps store and exchange a small amount of information, only between your own devices:</p>
       <ul>
         <li>
-          <strong>Pointer input.</strong> Movements, clicks and scrolls you make in Glidepad are sent to the Mac you paired
+          <strong>Pointer input.</strong> Movements, clicks and scrolls you make in GlideTouch are sent to the Mac you paired
           with, over an encrypted connection on your local network. They are not stored.
         </li>
         <li>
-          <strong>Device name and identifier.</strong> When you pair, Glidepad sends your device&apos;s name and a random
-          identifier created by the app to your Mac, so Glidepad Host can list and revoke paired devices. Your Mac&apos;s
+          <strong>Device name and identifier.</strong> When you pair, GlideTouch sends your device&apos;s name and a random
+          identifier created by the app to your Mac, so GlideTouch Host can list and revoke paired devices. Your Mac&apos;s
           name and a random identifier are shared with your phone in the same way.
         </li>
         <li>
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
         </li>
       </ul>
       <p>
-        You can remove this information at any time: forget a Mac in Glidepad, revoke a device in Glidepad Host, or delete
+        You can remove this information at any time: forget a Mac in GlideTouch, revoke a device in GlideTouch Host, or delete
         the apps.
       </p>
 
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
           The apps don&apos;t scan or contact other devices for any other purpose.
         </li>
         <li>
-          <strong>Accessibility (Mac).</strong> Glidepad Host needs this macOS permission to move the pointer, click and
+          <strong>Accessibility (Mac).</strong> GlideTouch Host needs this macOS permission to move the pointer, click and
           scroll for you. It doesn&apos;t read your screen, your keyboard input or the contents of other apps.
         </li>
       </ul>

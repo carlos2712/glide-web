@@ -1,10 +1,10 @@
 {
-  "name": "glidepad-how-to-video",
+  "name": "glidetouch-how-to-video",
   "private": true,
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render HowToUseGlidepad ../public/videos/how-to-use-glidepad.mp4 --codec=h264 --crf=20",
-    "poster": "remotion still HowToUseGlidepad ../public/videos/how-to-use-glidepad-poster.jpg --frame=60 --image-format=jpeg"
+    "render": "remotion render HowToUseGlideTouch ../public/videos/how-to-use-glidetouch.mp4 --codec=h264 --crf=20",
+    "poster": "remotion still HowToUseGlideTouch ../public/videos/how-to-use-glidetouch-poster.jpg --frame=60 --image-format=jpeg"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.548",
