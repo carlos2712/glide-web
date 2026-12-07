@@ -2,21 +2,21 @@
  * Site-wide settings. Update these before going public.
  */
 export const site = {
-  name: "Glide",
+  name: "Glidepad",
   tagline: "Trackpad for Mac",
   description:
     "Turn your iPhone or iPad into a trackpad for your Mac. Private, encrypted, and local-network only.",
   /** Public contact address shown on the Support and Privacy pages. */
   supportEmail: "support@example.com",
   /** Name of the developer (person or company) responsible for the apps. */
-  developer: "The Glide developer",
+  developer: "The Glidepad developer",
   /** Date the privacy policy last changed (shown on the page). */
-  privacyUpdated: "December 4, 2026",
+  privacyUpdated: "December 6, 2026",
   /** Year shown in the footer copyright. */
   copyrightYear: 2026,
   /** App Store link for the iOS app. Leave null until the app is live. */
   appStoreUrl: null as string | null,
-  /** Download link for the notarized Glide Host DMG. Leave null until it's published. */
+  /** Download link for the notarized Glidepad Host DMG. Leave null until it's published. */
   macDownloadUrl: null as string | null,
   macVersion: null as string | null,
   requirements: {

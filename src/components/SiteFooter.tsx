@@ -15,7 +15,7 @@ export function SiteFooter() {
         </ul>
       </div>
       <p className="mx-auto max-w-5xl px-6 pb-8 text-xs text-foreground/40">
-        Mac, iPhone, iPad and macOS are trademarks of Apple Inc. Glide is not affiliated with or endorsed by Apple Inc.
+        Mac, iPhone, iPad and macOS are trademarks of Apple Inc. Glidepad is not affiliated with or endorsed by Apple Inc.
       </p>
     </footer>
   );
