@@ -19,8 +19,8 @@ const features = [
 ];
 
 const steps = [
-  { title: "Install Glide Host on your Mac", body: "It lives in the menu bar. Allow Accessibility access so it can move the pointer." },
-  { title: "Open Glide on your iPhone or iPad", body: "Your Mac shows up automatically when both are on the same Wi-Fi." },
+  { title: "Install Glidepad Host on your Mac", body: "It lives in the menu bar. Allow Accessibility access so it can move the pointer." },
+  { title: "Open Glidepad on your iPhone or iPad", body: "Your Mac shows up automatically when both are on the same Wi-Fi." },
   { title: "Pair once with a code", body: "Click Pair New Device… on the Mac and type the code on your phone. Next time, just tap." },
 ];
 
@@ -48,7 +48,7 @@ export default function Home() {
           </div>
           <Image
             src="/app-icon.png"
-            alt="Glide app icon"
+            alt="Glidepad app icon"
             width={220}
             height={220}
             priority

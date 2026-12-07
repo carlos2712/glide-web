@@ -1,6 +1,6 @@
 # glide-web
 
-Website for **Glide** (iPhone/iPad trackpad for Mac) and **Glide Host** (the Mac companion app): home, download, support and privacy policy pages. These are the Support URL and Privacy Policy URL used in App Store Connect.
+Website for **Glidepad** (iPhone/iPad trackpad for Mac) and **Glidepad Host** (the Mac companion app): home, download, support and privacy policy pages. These are the Support URL and Privacy Policy URL used in App Store Connect.
 
 Built with Next.js (App Router) and Tailwind CSS, deployed on Vercel.
 
@@ -16,8 +16,8 @@ npm run dev
 Everything that changes at launch lives in [`src/lib/site.ts`](src/lib/site.ts):
 
 - `supportEmail`, `developer`: contact address and developer name shown on the site
-- `appStoreUrl`: App Store link once Glide is live
-- `macDownloadUrl`, `macVersion`: notarized Glide Host DMG (e.g. a GitHub Release asset)
+- `appStoreUrl`: App Store link once Glidepad is live
+- `macDownloadUrl`, `macVersion`: notarized Glidepad Host DMG (e.g. a GitHub Release asset)
 - `privacyUpdated`: bump whenever the privacy policy changes
 
 ## Pages

@@ -5,28 +5,28 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Download",
-  description: "Download Glide for iPhone and iPad, and the free Glide Host app for Mac.",
+  description: "Download Glidepad for iPhone and iPad, and the free Glidepad Host app for Mac.",
 };
 
 export default function DownloadPage() {
   const ready = Boolean(site.appStoreUrl && site.macDownloadUrl);
   return (
     <article className="prose-page mx-auto max-w-3xl px-6 py-16">
-      <h1 className="text-3xl font-bold tracking-tight">Download Glide</h1>
+      <h1 className="text-3xl font-bold tracking-tight">Download Glidepad</h1>
       <p className="mt-4">
-        Glide has two parts: the <strong>Glide</strong> app on your iPhone or iPad, and the free{" "}
-        <strong>Glide Host</strong> menu bar app on your Mac. You need both.
+        Glidepad has two parts: the <strong>Glidepad</strong> app on your iPhone or iPad, and the free{" "}
+        <strong>Glidepad Host</strong> menu bar app on your Mac. You need both.
       </p>
       {!ready && (
         <p className="mt-4 rounded-lg border border-brand/30 bg-brand/5 px-4 py-3">
-          Glide is almost ready. Downloads will appear here at launch.
+          Glidepad is almost ready. Downloads will appear here at launch.
         </p>
       )}
       <div className="mt-8">
         <DownloadButtons />
       </div>
 
-      <h2>Glide Host for Mac</h2>
+      <h2>Glidepad Host for Mac</h2>
       <ul>
         <li>{site.requirements.mac}, Apple silicon or Intel.</li>
         <li>Signed with an Apple Developer ID and notarized by Apple.</li>
@@ -36,10 +36,10 @@ export default function DownloadPage() {
         </li>
       </ul>
 
-      <h2>Glide for iPhone and iPad</h2>
+      <h2>Glidepad for iPhone and iPad</h2>
       <ul>
         <li>{site.requirements.ios}.</li>
-        <li>Allow Local Network access when asked so Glide can find your Mac.</li>
+        <li>Allow Local Network access when asked so Glidepad can find your Mac.</li>
       </ul>
     </article>
   );
