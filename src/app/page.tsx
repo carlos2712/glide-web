@@ -19,8 +19,8 @@ const features = [
 ];
 
 const steps = [
-  { title: "Install Glidepad Host on your Mac", body: "It lives in the menu bar. Allow Accessibility access so it can move the pointer." },
-  { title: "Open Glidepad on your iPhone or iPad", body: "Your Mac shows up automatically when both are on the same Wi-Fi." },
+  { title: "Install GlideTouch Host on your Mac", body: "It lives in the menu bar. Allow Accessibility access so it can move the pointer." },
+  { title: "Open GlideTouch on your iPhone or iPad", body: "Your Mac shows up automatically when both are on the same Wi-Fi." },
   { title: "Pair once with a code", body: "Click Pair New Device… on the Mac and type the code on your phone. Next time, just tap." },
 ];
 
@@ -48,7 +48,7 @@ export default function Home() {
           </div>
           <Image
             src="/app-icon.png"
-            alt="Glidepad app icon"
+            alt="GlideTouch app icon"
             width={220}
             height={220}
             priority
@@ -60,15 +60,15 @@ export default function Home() {
       <section className="mx-auto max-w-5xl px-6 pt-16">
         <h2 className="mb-6 text-2xl font-semibold">See how it works</h2>
         <video
-          src="/videos/how-to-use-glidepad.mp4"
-          poster="/videos/how-to-use-glidepad-poster.jpg"
+          src="/videos/how-to-use-glidetouch.mp4"
+          poster="/videos/how-to-use-glidetouch-poster.jpg"
           controls
           muted
           playsInline
           preload="metadata"
           className="aspect-video w-full rounded-2xl shadow-2xl shadow-[#5b5bf6]/20"
         >
-          A 40-second walkthrough: install Glidepad Host, allow Accessibility, pair with a code, then use your
+          A 40-second walkthrough: install GlideTouch Host, allow Accessibility, pair with a code, then use your
           iPhone as a trackpad.
         </video>
       </section>

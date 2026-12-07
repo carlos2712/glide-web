@@ -17,7 +17,7 @@ const scenes = [
 
 export const TOTAL_FRAMES = scenes.reduce((sum, scene) => sum + scene.frames, 0);
 
-export const HowToUseGlidepad: React.FC = () => (
+export const HowToUseGlideTouch: React.FC = () => (
   <Series>
     {scenes.map(({ component: Component, frames }, i) => (
       <Series.Sequence key={i} durationInFrames={frames}>

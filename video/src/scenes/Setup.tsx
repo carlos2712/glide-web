@@ -22,7 +22,7 @@ const H = 680;
 const LEFT = (1920 - W) / 2 - 12;
 const TOP = 280;
 
-/** Step 1: Glidepad Host appears in the menu bar; click it and press Grant Access. */
+/** Step 1: GlideTouch Host appears in the menu bar; click it and press Grant Access. */
 export const InstallHost: React.FC = () => {
   const frame = useCurrentFrame();
   const icon = usePop(18, 10);
@@ -37,12 +37,12 @@ export const InstallHost: React.FC = () => {
 
   return (
     <Scene>
-      <Caption step={1} title="Install Glidepad Host on your Mac" subtitle="It lives in your menu bar." />
+      <Caption step={1} title="Install GlideTouch Host on your Mac" subtitle="It lives in your menu bar." />
       <MacScreen width={W} height={H} left={LEFT} top={TOP} showIcon={icon} iconActive={frame >= 72}>
         <HostMenu screenWidth={W} open={open} status="Waiting for a device on MacBook Pro">
           <div style={{ color: "#e08600", fontWeight: 600 }}>⚠ Accessibility access needed</div>
           <div style={{ fontSize: 15, color: colors.muted, lineHeight: 1.35 }}>
-            macOS only lets Glidepad Host move the pointer after you allow it in Privacy &amp; Security → Accessibility.
+            macOS only lets GlideTouch Host move the pointer after you allow it in Privacy &amp; Security → Accessibility.
           </div>
           <div style={{ display: "flex", gap: 10 }}>
             <MacButton label="Grant Access" primary pressed={clickGrant} />
@@ -82,7 +82,7 @@ const Toggle: React.FC<{ on: number }> = ({ on }) => (
   </div>
 );
 
-/** Step 2: System Settings → Privacy & Security → Accessibility → turn on Glidepad Host. */
+/** Step 2: System Settings → Privacy & Security → Accessibility → turn on GlideTouch Host. */
 export const AllowAccessibility: React.FC = () => {
   const frame = useCurrentFrame();
   const win = { left: 140, top: 80, width: 820, height: 540 };
@@ -94,7 +94,7 @@ export const AllowAccessibility: React.FC = () => {
   const sidebar = ["Wi‑Fi", "Bluetooth", "General", "Privacy & Security", "Displays"];
   return (
     <Scene>
-      <Caption step={2} title="Allow Accessibility" subtitle="So Glidepad Host can move your pointer." />
+      <Caption step={2} title="Allow Accessibility" subtitle="So GlideTouch Host can move your pointer." />
       <MacScreen width={W} height={H} left={LEFT} top={TOP}>
         <div
           style={{
@@ -130,7 +130,7 @@ export const AllowAccessibility: React.FC = () => {
             </div>
             <div style={{ border: "1px solid #e4e4ea", borderRadius: 12 }}>
               {[
-                { name: "Glidepad Host", on, icon: true },
+                { name: "GlideTouch Host", on, icon: true },
                 { name: "Script Editor", on: 0, icon: false },
               ].map((row, i) => (
                 <div
@@ -164,7 +164,7 @@ export const AllowAccessibility: React.FC = () => {
                 opacity: done,
               }}
             >
-              ✓ Glidepad Host can now move the pointer
+              ✓ GlideTouch Host can now move the pointer
             </div>
           </div>
         </div>

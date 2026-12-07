@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Packages the notarized Glidepad Host.app into a DMG served by the website.
+# Packages the notarized GlideTouch Host.app into a DMG served by the website.
 #
 # Usage:
-#   1. Export the notarized app from Xcode into releases/mac/Glidepad Host.app
+#   1. Export the notarized app from Xcode into releases/mac/GlideTouch Host.app
 #   2. Run: scripts/package-mac.sh
 #   3. Commit public/downloads/ and src/lib/site.ts
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-APP="$ROOT/releases/mac/Glidepad Host.app"
+APP="$ROOT/releases/mac/GlideTouch Host.app"
 OUT_DIR="$ROOT/public/downloads"
 
 [[ -d "$APP" ]] || { echo "Missing $APP" >&2; exit 1; }
@@ -18,16 +18,16 @@ spctl -a -vv "$APP"
 xcrun stapler validate "$APP"
 
 VERSION="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$APP/Contents/Info.plist")"
-DMG="$OUT_DIR/Glidepad-Host-$VERSION.dmg"
+DMG="$OUT_DIR/GlideTouch-Host-$VERSION.dmg"
 
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
-ditto "$APP" "$STAGE/Glidepad Host.app"
+ditto "$APP" "$STAGE/GlideTouch Host.app"
 ln -s /Applications "$STAGE/Applications"
 
 mkdir -p "$OUT_DIR"
 rm -f "$DMG"
-hdiutil create -volname "Glidepad Host" -srcfolder "$STAGE" -fs HFS+ -format UDZO -ov "$DMG"
+hdiutil create -volname "GlideTouch Host" -srcfolder "$STAGE" -fs HFS+ -format UDZO -ov "$DMG"
 
 # Sign the DMG too if a Developer ID identity is available.
 IDENTITY="$(security find-identity -v -p codesigning | sed -n 's/.*"\(Developer ID Application:[^"]*\)".*/\1/p' | head -1)"

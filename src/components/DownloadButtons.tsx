@@ -24,10 +24,10 @@ function Button({ href, label, sublabel, primary }: { href: string | null; label
 export function DownloadButtons() {
   return (
     <div className="flex flex-wrap gap-4">
-      <Button href={site.appStoreUrl} label="Glidepad for iPhone & iPad" sublabel="Download on the App Store" primary />
+      <Button href={site.appStoreUrl} label="GlideTouch for iPhone & iPad" sublabel="Download on the App Store" primary />
       <Button
         href={site.macDownloadUrl}
-        label="Glidepad Host for Mac"
+        label="GlideTouch Host for Mac"
         sublabel={site.macVersion ? `Free download · v${site.macVersion}` : "Free download"}
       />
     </div>

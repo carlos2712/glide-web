@@ -39,7 +39,7 @@ export const Intro: React.FC = () => {
             transform: `translateY(${(1 - title) * 24}px)`,
           }}
         >
-          How to use Glidepad
+          How to use GlideTouch
         </div>
         <div style={{ fontSize: 40, color: colors.muted, marginTop: 16, opacity: sub }}>
           Turn your iPhone into your Mac&apos;s trackpad.
@@ -84,14 +84,14 @@ export const Outro: React.FC = () => {
           <AppIcon size={200} />
         </div>
         <div style={{ fontSize: 96, fontWeight: 800, letterSpacing: -2, marginTop: 44, opacity: title }}>
-          Glidepad
+          GlideTouch
         </div>
         <div style={{ fontSize: 38, color: colors.muted, marginTop: 8, opacity: title }}>
           That&apos;s it. Your iPhone is now your Mac&apos;s trackpad.
         </div>
         <div style={{ display: "flex", gap: 28, marginTop: 56 }}>
-          <Pill primary sub="Download on the App Store" title="Glidepad for iPhone & iPad" t={pills} />
-          <Pill sub="Free download" title="Glidepad Host for Mac" t={pills} />
+          <Pill primary sub="Download on the App Store" title="GlideTouch for iPhone & iPad" t={pills} />
+          <Pill sub="Free download" title="GlideTouch Host for Mac" t={pills} />
         </div>
       </Centered>
     </Scene>
