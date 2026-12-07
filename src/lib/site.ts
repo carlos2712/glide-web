@@ -7,9 +7,9 @@ export const site = {
   description:
     "Turn your iPhone or iPad into a trackpad for your Mac. Private, encrypted, and local-network only.",
   /** Public contact address shown on the Support and Privacy pages. */
-  supportEmail: "support@example.com",
+  supportEmail: "glidepad.support@gmail.com",
   /** Name of the developer (person or company) responsible for the apps. */
-  developer: "The Glidepad developer",
+  developer: "Carlos Orjuela",
   /** Date the privacy policy last changed (shown on the page). */
   privacyUpdated: "December 6, 2026",
   /** Year shown in the footer copyright. */
