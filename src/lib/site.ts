@@ -16,9 +16,8 @@ export const site = {
   copyrightYear: 2026,
   /** App Store link for the iOS app. Leave null until the app is live. */
   appStoreUrl: null as string | null,
-  /** Download link for the notarized GlideTouch Host DMG (built by scripts/package-mac.sh).
-   *  Still the pre-rename Glidepad build until a notarized GlideTouch Host is packaged. */
-  macDownloadUrl: "/downloads/Glidepad-Host-1.0.dmg" as string | null,
+  /** Download link for the notarized GlideTouch Host DMG (built by scripts/package-mac.sh). */
+  macDownloadUrl: "/downloads/GlideTouch-Host-1.0.dmg" as string | null,
   macVersion: "1.0" as string | null,
   requirements: {
     ios: "iOS 17 or later (iPhone and iPad)",
