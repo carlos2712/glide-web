@@ -28,3 +28,15 @@ Everything that changes at launch lives in [`src/lib/site.ts`](src/lib/site.ts):
 | `/download` | iOS + Mac downloads (shows "coming soon" until links are set) |
 | `/support` | Setup + FAQ. Use as the App Store **Support URL** |
 | `/privacy` | Privacy policy. Use as the App Store **Privacy Policy URL** |
+
+## How-to video
+
+The "See how it works" video on the home page is made with [Remotion](https://www.remotion.dev) in [`video/`](video/) (its own package, kept out of the Next.js build). The scene-by-scene script is in [`video/SCRIPT.md`](video/SCRIPT.md).
+
+```bash
+cd video
+npm install
+npm run studio   # preview and tweak in the browser
+npm run render   # writes public/videos/how-to-use-glidepad.mp4
+npm run poster   # writes public/videos/how-to-use-glidepad-poster.jpg
+```

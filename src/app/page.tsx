@@ -57,6 +57,22 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-5xl px-6 pt-16">
+        <h2 className="mb-6 text-2xl font-semibold">See how it works</h2>
+        <video
+          src="/videos/how-to-use-glidepad.mp4"
+          poster="/videos/how-to-use-glidepad-poster.jpg"
+          controls
+          muted
+          playsInline
+          preload="metadata"
+          className="aspect-video w-full rounded-2xl shadow-2xl shadow-[#5b5bf6]/20"
+        >
+          A 40-second walkthrough: install Glidepad Host, allow Accessibility, pair with a code, then use your
+          iPhone as a trackpad.
+        </video>
+      </section>
+
       <section className="mx-auto grid max-w-5xl gap-8 px-6 py-16 md:grid-cols-3">
         {features.map((feature) => (
           <div key={feature.title}>
