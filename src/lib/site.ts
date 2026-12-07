@@ -16,9 +16,9 @@ export const site = {
   copyrightYear: 2026,
   /** App Store link for the iOS app. Leave null until the app is live. */
   appStoreUrl: null as string | null,
-  /** Download link for the notarized Glidepad Host DMG. Leave null until it's published. */
-  macDownloadUrl: null as string | null,
-  macVersion: null as string | null,
+  /** Download link for the notarized Glidepad Host DMG (built by scripts/package-mac.sh). */
+  macDownloadUrl: "/downloads/Glidepad-Host-1.0.dmg" as string | null,
+  macVersion: "1.0" as string | null,
   requirements: {
     ios: "iOS 17 or later (iPhone and iPad)",
     mac: "macOS 14 Sonoma or later",

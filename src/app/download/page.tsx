@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function DownloadPage() {
-  const ready = Boolean(site.appStoreUrl && site.macDownloadUrl);
+  const iosReady = Boolean(site.appStoreUrl);
   return (
     <article className="prose-page mx-auto max-w-3xl px-6 py-16">
       <h1 className="text-3xl font-bold tracking-tight">Download Glidepad</h1>
@@ -17,9 +17,9 @@ export default function DownloadPage() {
         Glidepad has two parts: the <strong>Glidepad</strong> app on your iPhone or iPad, and the free{" "}
         <strong>Glidepad Host</strong> menu bar app on your Mac. You need both.
       </p>
-      {!ready && (
+      {!iosReady && (
         <p className="mt-4 rounded-lg border border-brand/30 bg-brand/5 px-4 py-3">
-          Glidepad is almost ready. Downloads will appear here at launch.
+          Glidepad Host for Mac is available now. The iPhone and iPad app is coming soon to the App Store.
         </p>
       )}
       <div className="mt-8">
@@ -30,6 +30,7 @@ export default function DownloadPage() {
       <ul>
         <li>{site.requirements.mac}, Apple silicon or Intel.</li>
         <li>Signed with an Apple Developer ID and notarized by Apple.</li>
+        <li>Open the downloaded DMG and drag Glidepad Host into your Applications folder.</li>
         <li>
           After installing, open it from Applications and allow Accessibility access when asked. See{" "}
           <Link href="/support">Support</Link> for step-by-step setup.
