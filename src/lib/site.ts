@@ -14,8 +14,8 @@ export const site = {
   privacyUpdated: "December 6, 2026",
   /** Year shown in the footer copyright. */
   copyrightYear: 2026,
-  /** App Store link for the iOS app. Leave null until the app is live. */
-  appStoreUrl: null as string | null,
+  /** App Store link for the iOS app (null shows "Coming soon"). */
+  appStoreUrl: "https://apps.apple.com/app/id6843859138" as string | null,
   /** Download link for the notarized GlideTouch Host DMG (built by scripts/package-mac.sh). */
   macDownloadUrl: "/downloads/GlideTouch-Host-1.0.dmg" as string | null,
   macVersion: "1.0" as string | null,
